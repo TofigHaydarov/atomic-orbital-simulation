@@ -31,9 +31,9 @@ The resulting sparse/tridiagonal Hamiltonian matrix $H = T + \text{diag}(V_{\tex
 
 ## Sample Outputs
 
-| $Z = 1$ ($1s$ Orbital) | $Z = 3$ ($2s$ Orbital) | $Z = 5$ ($2p$ Orbital) |
+| $Z = 2$ ($1s$ Orbital) | $Z = 5$ ($2p$ Orbital) | $Z = 21$ ($3d$ Orbital) |
 | :---: | :---: | :---: |
-| ![1s Orbital](images/orbital_1s.png) | ![2s Orbital](images/orbital_2s.png) | ![2p Orbital](images/orbital_2p.png) |
+| ![1s Orbital](images/Helium_1s.png) | ![2p Orbital](images/Bor_2p.png) | ![3d Orbital](images/Scandium_3d.png) |
 
 ## Physical Assumptions & Limitations
 
@@ -44,5 +44,5 @@ The resulting sparse/tridiagonal Hamiltonian matrix $H = T + \text{diag}(V_{\tex
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/TofigHaydarov/radial-schrodinger-solver.git](https://github.com/TofigHaydarov/radial-schrodinger-solver.git)
-   cd radial-schrodinger-solver
+   git clone [https://github.com/TofigHaydarov/atomic-orbital-simulation.git](https://github.com/TofigHaydarov/atomic-orbital-simulation.git)
+   cd atomic-orbital-simulation
