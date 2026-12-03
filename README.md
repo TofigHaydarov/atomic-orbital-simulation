@@ -33,7 +33,7 @@ The resulting sparse/tridiagonal Hamiltonian matrix $H = T + \text{diag}(V_{\tex
 
 | $Z = 2$ ($1s$ Orbital) | $Z = 5$ ($2p$ Orbital) | $Z = 21$ ($3d$ Orbital) |
 | :---: | :---: | :---: |
-| ![1s Orbital](images/Helium_1s.png) | ![2p Orbital](images/Bor_2p.png) | ![3d Orbital](images/Scandium_3d.png) |
+| ![1s Orbital](Images/Helium_1s.png) | ![2p Orbital](Images/Bor_2p.png) | ![3d Orbital](Images/Scandium_3d.png) |
 
 ## Physical Assumptions & Limitations
 
